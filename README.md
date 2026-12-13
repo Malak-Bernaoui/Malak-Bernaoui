@@ -10,7 +10,7 @@
 
 ## 🙋‍♀️ À propos de moi
 
-- 🎓 Étudiante en cycle ingénieur à l'EMSI Casablanca.
+- 🎓 Étudiante en 2 -ème année cycle ingénieur à l'EMSI Casablanca.
 - 💻 Diplômée Technicienne Spécialisée en Développement Digital – Full Stack (OFPPT).
 - 🚀 Expérience sur des projets de développement web et mobile.
 - 📱 Exploration du développement mobile avec React Native et Expo.
@@ -68,15 +68,16 @@
 ---
 
 ## 🚀 Quelques projets
+### 🎓 Gestion des notes et des absences
+Application web de gestion académique permettant de faciliter le suivi des étudiants, des résultats scolaires et des absences.
 
-### 🥗 Diha Fsehtek – Application intelligente de santé
-Concept d'application mobile intégrant l'intelligence artificielle pour accompagner les utilisateurs dans leurs choix alimentaires.
+- Gestion des étudiants et des informations académiques.
+- Ajout, modification et consultation des notes.
+- Suivi et gestion des absences.
+- Calcul et consultation des moyennes.
+- Gestion des classes et des matières.
 
-- Identification des allergènes.
-- Recommandations nutritionnelles personnalisées.
-- Analyse des préférences alimentaires.
-
-**Technologies et outils :** Python, Scikit-learn, Open Food Facts, MySQL.
+**Technologies :** React, Laravel, MySQL.
 
 ### 📱 Applications mobiles avec React Native
 Développement de petites applications mobiles pour apprendre et pratiquer :
@@ -110,7 +111,7 @@ Développement de petites applications mobiles pour apprendre et pratiquer :
 
 ## 📫 Me contacter
 
-💼 **LinkedIn :** [Mon profil LinkedIn](Malak Bernaoui)
+💼 **LinkedIn :** Malak Bernaoui
 
 📧 **Email :** malakbernaouii@gmail.com 
 
